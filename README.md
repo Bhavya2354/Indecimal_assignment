@@ -1,4 +1,4 @@
-# Construction AI Assistant – Mini RAG (Product-Oriented)
+# Construction AI Assistant
 
 ## Problem Statement
 Construction customers often struggle to find **clear, reliable answers** hidden across policies, FAQs, and brochures.  
@@ -60,7 +60,6 @@ This project uses a `.env` file for configurable runtime parameters such as:
 - Generation limits
 - Strict grounding mode
 
-The `.env` file is intentionally excluded from version control.
 
 ### Example `.env` (template only)
 
@@ -72,6 +71,9 @@ LLM_MODEL=google/flan-t5-base
 TOP_K=3
 MAX_NEW_TOKENS=150
 STRICT_GROUNDING=true
+
+The .env file is included only to simplify local setup and reproducibility.
+In production, this is a critical security risk and .env must never be committed.
 
 
 
